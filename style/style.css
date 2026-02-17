@@ -1,0 +1,14 @@
+body {
+	background-color: #000000;
+}
+
+button {
+	background-color: #00ff00;
+	color: #000000;
+	cursor: pointer;
+}
+
+h1 {
+	cursor: default;
+	color: #00ff00;
+}
